@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Airstream Pressure Washing</title>
+    <meta name="description" content="Contact Airstream Pressure Washing for fleet, commercial, residential, deep clean, and janitorial services." />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Airstream Pressure Washing home">
+          <span class="brand-name">Airstream Pressure Washing</span>
+          <span class="brand-sub">Pressure Washing + Facility Maintenance</span>
+        </a>
+        <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="primary-nav" id="site-nav" data-primary-nav>
+          <a href="index.html">Home</a>
+          <a href="fleet.html">Fleet</a>
+          <a href="commercial.html">Commercial</a>
+          <a href="residential.html">Residential</a>
+          <a href="deepclean.html">Deep Clean</a>
+          <a href="janitorial.html">Janitorial</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-shell">
+      <section class="hero reveal">
+        <span class="eyebrow">CONTACT</span>
+        <h1>Contact Us</h1>
+        <p class="hero-copy">
+          If you have a question for us, or would like us to contact you, you can contact us at the telephone or email
+          below
+        </p>
+        <div class="contact-lines" style="margin-top: 1rem;">
+          <p><strong>Location:</strong> 1625 Gilpen Ave, South Elgin, Illinois 60177</p>
+          <p><strong>Telephone:</strong> <a href="tel:8478889274">847-888-9274</a></p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:cgesel@airstreampressurewashinginc.com">cgesel@airstreampressurewashinginc.com</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section reveal" data-delay="1">
+        <div class="section-head">
+          <h2>Job Quote Form</h2>
+          <p>
+            The owners are involved in the day-to-day operation and truly care about customer satisfaction. This means we
+            are fully accountable for everything we do. Fill out the job quote form today or call to speak to one of our
+            knowledgeable fleet washing experts!
+          </p>
+        </div>
+
+        <form name="job-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html" class="form-wrap">
+          <input type="hidden" name="form-name" value="job-quote" />
+          <p class="hidden">
+            <label>
+              Don&apos;t fill this out if you&apos;re human:
+              <input name="bot-field" />
+            </label>
+          </p>
+
+          <div class="form-grid">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+
+            <label>
+              Telephone
+              <input type="tel" name="telephone" autocomplete="tel" />
+            </label>
+
+            <label>
+              Service
+              <select name="service" required>
+                <option value="">Select a service</option>
+                <option>Fleet Cleaning</option>
+                <option>Commercial</option>
+                <option>Residential</option>
+                <option>Pressure Washing</option>
+                <option>Window Washing</option>
+                <option>Deep Clean</option>
+                <option>Janitorial Services</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Message
+            <textarea name="message" placeholder="Tell us about your project"></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Submit Job Quote Request</button>
+          <p class="muted">Form submissions are captured by Netlify Forms.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-shell site-footer">
+      <div class="footer-grid">
+        <p class="kicker" style="margin: 0;">SERVICES</p>
+        <div class="footer-services">
+          <span>Fleet Cleaning</span>
+          <span>Commercial</span>
+          <span>Residential</span>
+        </div>
+        <p class="small">THIS WEBSITE HAS BEEN DESIGNED &amp; DEVELOPED BY 10COM WEB DEVELOPMENT</p>
+        <p class="small">&copy; <span data-current-year></span> Airstream Pressure Washing</p>
+      </div>
+    </footer>
+
+    <script src="assets/site.js"></script>
+  </body>
+</html>
